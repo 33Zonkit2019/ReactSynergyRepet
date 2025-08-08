@@ -1,38 +1,100 @@
-.App {
-  text-align: center;
+body{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(226, 226, 226);
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App{
+    margin: 100px 250px 600px 250px;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.firstDiv{
+    margin-bottom: 100px;
 }
+.firstHomework{
+    background-color: rgb(190, 124, 0);
+    border: 2px solid black;
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
-
-.App-link {
-  color: #61dafb;
+.olSpisok{
+    background-color: rgb(223, 171, 1);
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    list-style-type: upper-roman; 
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.liJs{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.secondArea{
+    height: 400px;
+    background-color: rgb(98, 255, 247);
+}
+.countSumNum{
+    display: flex;
+    justify-content: center;
+    font-size: xx-large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 100px;
+}
+.firstSumCountNum{
+    background-color: rgb(255, 166, 0);
+    margin: 50px 100px 100px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 70px;
+    border: black solid 2px;
+}
+.secondSumCountNum{
+    background-color: rgb(255, 166, 0);
+    margin: 50px 0px 100px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 70px;
+    border: black solid 2px;
+}
+.secondAreaButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 60px;
+    font-size: xx-large;
+    background-color: rgb(255, 166, 0);
+}
+.secondAreaInp{
+    margin-top: 40px;
+    width: 130px;
+    height: 40px;
+    font-size: xx-large;
+    background-color: rgb(255, 166, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.divSecondAreaInp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.secontAreaBTN{
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+}
+.secondAreaImg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+    width: 40.3dvi;
+    height: 20dvi;
+}
+.secondAreaBtnDog{
+    margin-top: 20px;
+    height: 30px;
 }
